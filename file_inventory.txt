@@ -7,7 +7,11 @@
 # already set for files that still exist, and only adds/drops entries for
 # files that appeared/disappeared on disk. Edit the flags by hand.
 
+.claude/settings.json Y
 .gitignore Y
+BDTReweightTrainingOutputs/RESReweights/FlatFlux_WithEmiss10MeV_numu_Ar40_GENIE_BS_to_NEUT_DCC_bdtreweighter.json Y
+BDTReweightTrainingOutputs/ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pn_bdtreweighter.json Y
+BDTReweightTrainingOutputs/ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pp_bdtreweighter.json Y
 CCMEC_template/README.md Y
 CCMEC_template/ccmec_weight_maps_3d_q0_q3_Enu_all_flavors_valencia_martini.root N
 CCQERPAReweight/README.md Y
@@ -254,9 +258,8 @@ QEFix/reweight_data_v3_04_02a_to_v3_06_02_sbn2_CCQE_numubar_2.90GeV_flat.root N
 QEFix/reweight_data_v3_04_02a_to_v3_06_02_sbn2_CCQE_numubar_2.95GeV_flat.root N
 QEFix/reweight_data_v3_04_02a_to_v3_06_02_sbn2_CCQE_numubar_3.00GeV_flat.root N
 QEInterference/ACHILLES_weights.root N
+QEInterference/README.md Y
 README.md Y
-ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pn_bdtreweighter.json Y
-ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pp_bdtreweighter.json Y
 manifest.json Y
 scripts/download_data.sh Y
 scripts/package_data_release.py Y
